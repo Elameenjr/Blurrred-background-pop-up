@@ -1,0 +1,98 @@
+body{
+    margin: 0;
+
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+    align-items: center;
+    justify-content: center; 
+    background: url(https://images.unsplash.com/photo-1547394765-185e1e68f34e?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fGNvbXB1dGVyfGVufDB8fDB8fHww);
+ background-size: cover;
+}
+h1{
+    font-size: 60px;
+    color: white;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    letter-spacing: 4px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+.btn{
+    padding: 15px 30px;
+    font-size: 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: orangered;
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: background-color 0.3s ease;
+}
+.btn:hover{
+    filter: brightness(0.8);
+}
+.active.container{
+    filter: blur(5px) brightness(.7);
+}
+.pop-up-container{
+    position: fixed;
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%);
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    display: flex;
+    flex-direction: column;
+    background: url(https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fGNvbXB1dGVyfGVufDB8fDB8fHww);
+    background-size: cover;
+    opacity: 1;
+    transition: all 0.7s;
+}
+h4{
+    font-size: 30px;
+    margin: 10px 0;
+    font-family: sans-serif;
+    color: blueviolet;
+
+}
+label{
+    color: blueviolet;
+    font-family: sans-serif;
+
+}
+.pop-up-btn{
+    background-color: orangered;
+    padding: 10px;
+    font-size: 20px;
+    cursor: pointer;
+    border: 2px solid;
+}
+.input{
+    border: 2px solid;
+    padding: 10px;
+    margin: 10 px 0;
+    font-size: 20px;
+    text-align: center;
+}
+.input::placeholder{
+    color: lightgray;
+
+}
+.close-icon{
+    position: absolute;
+    right: 20px;
+    cursor: pointer;
+
+}
+.close-icon:hover{
+    color: orangered;
+}
+.active.pop-up-container{
+    visibility: hidden;
+    opacity: 0;
+    top: 10%;
+}
